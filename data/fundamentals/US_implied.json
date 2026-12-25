@@ -1,16 +1,16 @@
 {
  "moves": {
   "RR": {
-   "at": "2026-12-23",
+   "at": "2026-12-24",
    "earn": "2026-12-28",
    "expiry": "2026-12-31",
-   "move": 21.2,
-   "spot": 0.66,
-   "straddle": 0.14,
-   "strike": 0.5,
+   "move": 34.2,
+   "spot": 0.76,
+   "straddle": 0.26,
+   "strike": 1.0,
    "when": ""
   }
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "version": 1
 }
